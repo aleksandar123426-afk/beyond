@@ -17,14 +17,14 @@ class Assets(SimpleHTTPRequestHandler):
 if __name__ == '__main__':
     root = Path(__file__).resolve().parent / 'out'
     if not (root / 'index.html').is_file():
-        raise SystemExit("Nedostaje out/index.html")
+        raise SystemExit("Missing out/index.html. Run npm run build first.")
     handler = partial(Assets, directory=str(root))
     try:
         server = LocalServer(("127.0.0.1", 3187), handler)
     except OSError:
         server = LocalServer(("127.0.0.1", 0), handler)
     url = f"http://localhost:{server.server_port}/"
-    print(f"BEYOND   {url}\nZa zaustavljanje pritisnite Control+C", flush=True)
+    print(f"BEYOND   {url}\nPress Control+C to stop the server.", flush=True)
     if '--no-open' not in sys.argv:
         webbrowser.open(url)
     try:

@@ -1,10 +1,10 @@
 # BEYOND
 
-BEYOND je dvojezični interaktivni vodič kroz svemir. Sadrži 104 članka, Sunčev sistem, 11 NASA modela, simulaciju crne rupe, multiverzum i alate za istraživanje. Projekat koristi Next.js, TypeScript, React Three Fiber i Three.js.
+Explore the Solar System, rotate NASA spacecraft, and see how a clock near a black hole compares with one far away. BEYOND is an interactive guide to astronomy with **104 articles in English and Serbian**. English is the default language.
 
-## Pokretanje iz GitHub repozitorijuma
+## Run locally
 
-Potrebni su Node.js 22 ili 24, npm i pregledač sa podrškom za WebGL 2. Nakon prijave na GitHub pokrenite sledeće komande.
+You need Node.js 22 or 24, npm, and a browser with WebGL 2 enabled.
 
 ```sh
 git clone https://github.com/aleksandar123426-afk/beyond.git
@@ -13,9 +13,31 @@ npm ci
 npm run dev
 ```
 
-Otvorite [razvojni server](http://localhost:3000/). Ako je port zauzet, pratite adresu koju Next.js ispiše u terminalu.
+Open [localhost:3000](http://localhost:3000/). If that port is busy, use the address Next.js prints in the terminal.
 
-## Produkcijska verzija
+## Explore
+
+- **Solar System** — Select a planet or moon to follow it. Switch between overview and true scale, compare diameters, or change the simulation speed in days per second. Use the object list to select bodies that appear smaller than a pixel.
+- **NASA** — Browse the mission timeline, inspect 11 interactive exhibits, and open [NASA’s Astronomy Picture of the Day](https://science.nasa.gov/apod/).
+- **Black Holes and Multiverse** — Approach a simulated event horizon, compare clocks, or rotate a projection of a four-dimensional cube.
+- **Space Mysteries and Classified Archives** — Examine observations, hypotheses, and disputed claims alongside their sources. Archive photographs provide context. Each status label applies to the claim described in the article.
+- **Extraterrestrial Life and Beyond Reality** — Explore a schematic map of candidate worlds, adjust the Drake equation, and take a final trip through cosmic scales.
+
+The menu also includes the quiz, distance and age calculators, favorites, reading history, and graphics settings.
+
+| Control | Action |
+| --- | --- |
+| Drag | Rotate a 3D view |
+| Scroll or pinch | Zoom in a 3D view |
+| `/` | Search |
+| `C` | Toggle cinematic mode |
+| `Esc` | Close a panel or go back one level |
+| EN / SR | Switch between English and Serbian in Latin script |
+| Sound control | Start or mute audio. Adjust volume in Settings. |
+
+Your browser stores favorites, reading history, and language preferences for each site address and port.
+
+## Build and deploy
 
 ```sh
 npm run check
@@ -23,26 +45,25 @@ npm run build
 python3 serve.py
 ```
 
-Komanda za izgradnju pravi direktorijum `out` sa gotovim sajtom. Taj direktorijum se generiše lokalno i nije deo Git istorije. Sadržaj direktorijuma može se objaviti u korenu statičkog HTTP servera.
+The build creates an `out/` directory that Git ignores. To deploy, serve its contents from the root of a static web host. The application uses root-relative asset paths.
 
-Lokalni pokretač koristi Python 3 i otvara [sajt](http://localhost:3187/) ili prvi slobodan port. Na Mac računaru nakon izgradnje može se koristiti i **Pokreni BEYOND.command**. Za zaustavljanje servera pritisnite Control+C u terminalu.
+The optional Python 3 server opens [localhost:3187](http://localhost:3187/) or another available port. On macOS, you can also double-click **Start BEYOND.command** after building. Press Control+C in the terminal to stop the server.
 
-## Istraživanje
+The local server can serve the articles, models, textures, and audio offline. External references and the daily NASA feature require internet access. The feature requests the latest post when opened and refreshes hourly while the panel is open.
 
-- U vrhu izaberite EN pa Srpski. Meni sadrži sve sekcije, istoriju, omiljene teme, kalkulatore, kviz i izvore materijala.
-- Miš ili dodir rotiraju 3D prikaze. Točkić ili dva prsta menjaju zum. Taster C menja filmski režim, / otvara pretragu, a Esc vraća na prethodni nivo.
-- U Sunčevom sistemu birajte telo klikom ili iz liste. Brzina je izražena u simuliranim danima po sekundi. Kada su male planete ispod rezolucije ekrana, koristite listu. Uključite zvuk u donjem levom uglu. Jačinu podesite u podešavanjima.
-- Omiljene teme, istorija i jezik čuvaju se u pregledaču po adresi i portu. Za ponovni pristup sačuvanim podacima koristite istu adresu.
-- WebGL 2 je potreban. Statički sadržaj i modeli rade bez interneta kada je uključen lokalni server. Internet je potreban za spoljne izvore i [NASA sliku dana](https://science.nasa.gov/apod/). Izvorna objava ostaje na engleskom, uz autorstvo iz API-ja kada je dostupno. Upit se osvežava pri svakom otvaranju i jednom na sat dok je prozor slike otvoren.
+## How to interpret the simulations
 
-## Kako tumačiti simulacije
+The Solar System uses circular orbits, mean distances, and approximate periods. Initial positions are chosen for visibility. True scale preserves relative diameters and orbital distances. The simulator does not predict positions for a specific date. Axial rotation, the asteroid belt, and the final camera journey are illustrative.
 
-Kružne putanje koriste srednja rastojanja i približne periode. Početni uglovi su odabrani radi preglednosti. Prava razmera koristi razmere prečnika i orbitalnih rastojanja. Položaji nisu efemeride. Pojas asteroida, rotacije i završno putovanje su ilustrativni. Mapa kandidata za život prikazuje šematske položaje i umetničke površine. Ne potvrđuje život ni na jednom svetu.
+The black hole shader approximates light bending and Doppler brightening. The clock uses the Schwarzschild relation Δτ = Δt √(1 − Rₛ/r) for a stationary observer outside the horizon. The fictional journey beyond the horizon is labeled as speculation.
 
-Crna rupa koristi približno optičko savijanje i Doplerovo pojačanje. Sat računa vreme posmatrača koji lebdi u Švarcšildovoj geometriji prema udaljenom satu, prema formuli Δτ = Δt √(1 − Rs/r). Prikaz ne integriše relativističke putanje zraka. Prolazak izvan horizonta je fikcija. Arhiva je urednički izbor javnih izvora. Fotografije daju kontekst, status se odnosi na opisanu tvrdnju.
+The habitability map uses schematic positions and artistic surfaces. The Drake calculator shows how assumptions affect an estimate. Neither establishes the presence of life beyond Earth.
 
-## Izvori i zasluge
+## Technology and credits
 
-Svaki članak ima sopstvene izvore. [Poreklo NASA modela i izmene](public/models/credits.txt) uključuju reprezentativni lunarni modul, zajedničku geometriju sondi Voyager, ilustrativne boje SLS i Oriona i približan položaj motora šatla. BEYOND je nezavisan edukativni projekat.
+Built with Next.js, TypeScript, React Three Fiber, Drei, Three.js, and custom GLSL shaders. Each article links to its own sources.
 
-Mape planeta, oblaka i prstenova potiču iz [Solar System Scope](https://www.solarsystemscope.com/textures/) pod licencom [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Promenjeni su veličina, kompresija i boje pri renderovanju. [Pluton](https://science.nasa.gov/resource/pluto-global-color-map/) je zasnovan na mapi NASA/JHUAPL/SwRI. Pozadina magline i ambijentalna muzika generisane su za BEYOND. Web Audio pravi efekte i menja zvučnu podlogu po sekciji. Fontovi su Manrope i Space Grotesk. Velike teksture, osvetljenje i broj čestica mogu uticati na brzinu. FPS je vidljiv u podešavanjima.
+- [NASA model credits and adaptations](public/models/credits.txt) describe the lunar module used for Apollo 11, shared Voyager geometry, illustrative SLS and Orion colors, and approximate Shuttle engine placement. BEYOND is an independent educational project.
+- [Solar System Scope](https://www.solarsystemscope.com/textures/) provides planet, cloud, and ring maps under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The project resizes and compresses the maps and adjusts colors while rendering.
+- The [Pluto map](https://science.nasa.gov/resource/pluto-global-color-map/) comes from NASA, Johns Hopkins APL, and SwRI.
+- The nebula background and ambient music were generated for BEYOND. Web Audio adds interface sounds and varies the soundscape by section. The fonts are Manrope and Space Grotesk.
