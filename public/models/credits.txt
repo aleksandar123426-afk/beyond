@@ -1,0 +1,41 @@
+BEYOND / NASA 3D gallery
+Izvori i izmene / Sources and modifications
+
+0   Saturn V — NASA / Michael D. Carbajal
+https://science.nasa.gov/3d-resources/saturn-v/
+
+1   Apollo Lunar Module — NASA / Michael D. Carbajal
+https://science.nasa.gov/3d-resources/apollo-lunar-module/
+
+2   Space Shuttle (D) — NASA / Johnson Space Center
+https://science.nasa.gov/3d-resources/space-shuttle-d/
+
+3   International Space Station — NASA Visualization Technology Applications and Development (VTAD)
+https://science.nasa.gov/resource/international-space-station-3d-model/
+
+4   James Webb Space Telescope (B) — NASA / Christopher R. Meaney
+https://science.nasa.gov/3d-resources/james-webb-space-telescope-b/
+
+5   Hubble Space Telescope (A) — DigitalSpace Corporation, NASA 3D Resources
+https://science.nasa.gov/3d-resources/hubble-space-telescope-a/
+
+6 / 7   Voyager Probe (B) — NASA / Michael D. Carbajal
+https://science.nasa.gov/3d-resources/voyager-probe-b/
+
+8   Mars 2020 Perseverance Rover — NASA / Jet Propulsion Laboratory
+https://science.nasa.gov/3d-resources/mars-2020-perseverance-rover/
+
+9   Space Launch System (SLS) Block 1 — NASA
+https://science.nasa.gov/3d-resources/space-launch-system-sls-block-1/
+
+10   Orion Capsule (no FBC) — NASA
+https://science.nasa.gov/3d-resources/orion-capsule/
+
+NASA 3D Resources
+https://github.com/nasa/NASA-3D-Resources
+
+EN
+BEYOND uses educational adaptations of NASA models. The gallery normalizes model sizes individually, combines geometry, compresses meshes and textures and adjusts materials for real-time lighting. The Apollo 11 exhibit shows the lunar module. Shuttle components were assembled for this view, with approximate engine placement. Both Voyager exhibits use the same spacecraft geometry at different angles. SLS and Orion are adapted from 3D printing files, with illustrative surface colors. Orion shows the crew capsule without its forward bay cover. These are representative configurations. This independent project has no affiliation with or endorsement from NASA.
+
+SR
+BEYOND koristi modele iz NASA zbirki prilagođene za edukativni prikaz. Svaki model ima sopstvenu razmeru. Geometrija je objedinjena, mreže i teksture komprimovane, a materijali prilagođeni osvetljenju u realnom vremenu. Eksponat misije Apolo 11 prikazuje lunarni modul. Delovi šatla su spojeni za ovaj prikaz, sa približnim položajem motora. Obe sonde Vojadžer predstavljene su istim modelom iz različitih uglova. SLS i Orion prilagođeni su iz datoteka za 3D štampu i imaju ilustrativne boje površina. Orion prikazuje kapsulu za posadu bez gornjeg zaštitnog poklopca. Prikazane konfiguracije služe za ilustraciju. NASA nije partner niti pokrovitelj ovog nezavisnog projekta.

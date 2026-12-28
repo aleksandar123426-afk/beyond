@@ -1,0 +1,26 @@
+# Dependencies and generated builds
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+__pycache__/
+*.py[cod]
+# Local configuration, credentials and hosting
+.env
+.env.*
+!.env.example
+.vercel/
+.netlify/
+.herenow/
+BEYOND-vlasnistvo.html
+*.pem
+*.key
+# Editor and work files
+.DS_Store
+*.log
+*.zip
+.vscode/
+.idea/

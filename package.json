@@ -1,0 +1,33 @@
+{
+  "name": "beyond",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.1.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "@react-three/fiber": "^9.5.0",
+    "@react-three/drei": "^10.7.7",
+    "three": "^0.182.0",
+    "framer-motion": "^12.23.0",
+    "gsap": "^3.14.0",
+    "lenis": "^1.3.0",
+    "lucide-react": "^0.560.0",
+    "@fontsource-variable/manrope": "^5.2.0",
+    "@fontsource-variable/space-grotesk": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9.0",
+    "@types/three": "^0.182.0",
+    "tailwindcss": "^4.1",
+    "@tailwindcss/postcss": "^4.1",
+    "sharp": "^0.34.0"
+  }
+}
